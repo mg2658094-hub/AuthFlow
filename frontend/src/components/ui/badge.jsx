@@ -1,5 +1,5 @@
-import { mergeProps } from "@base-ui/react/merge-props";
-import { useRender } from "@base-ui/react/use-render";
+import { mergeProps } from "../../../node_modules/@base-ui/react/merge-props";
+import { useRender } from "../../../node_modules/@base-ui/react/use-render";
 import { cva } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
