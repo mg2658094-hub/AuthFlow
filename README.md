@@ -110,7 +110,7 @@ AuthFlow/
 │   ├── package-lock.json
 │   └── vite.config.js
 │
-├── README.md
+└── README.md
 ```
 
 ## 🚀 Getting Started
@@ -183,8 +183,6 @@ Open the local URL provided by Vite:
 **Manoj Kumar Giri**
 
 [![GitHub](https://img.shields.io/badge/GitHub-mg2658094--hub-181717?logo=github)](https://github.com/mg2658094-hub)
-
-[View AuthFlow Repository](https://github.com/mg2658094-hub/AuthFlow)
 
 ---
 
