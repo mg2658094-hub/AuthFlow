@@ -256,16 +256,24 @@ Designed & Developed by Manoj Kumar Giri.
 
 A full-stack authentication application built with **React, Node.js, Express, and MongoDB**, featuring email verification, JWT-based authentication, protected routes, and OTP-powered password recovery.
 
+<br/>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-**[Live Application](https://auth-flow-nine-mu.vercel.app/)**
+<br/>
+
+<a href="https://auth-flow-nine-mu.vercel.app/">
+  <img src="https://img.shields.io/badge/Live_Application-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Application" />
+</a>
+
+<br/><br/>
 
 **Frontend:** Vercel &nbsp;·&nbsp; **Backend:** Render &nbsp;·&nbsp; **Database:** MongoDB Atlas
 
@@ -281,33 +289,33 @@ The application follows a client-server architecture, with a React-based fronten
 
 ## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%234F46E5" width="20" height="20" align="center" /> Key Features
 
-- 👤 **Account Registration:** Register users with username, email, and password.
-- 📧 **Email Verification:** Verify user accounts through email-based verification links.
-- 🔐 **JWT Authentication:** Authenticate users using JSON Web Tokens and bcryptjs password hashing.
-- 🛡️ **Protected Routes:** Restrict application access to authenticated users.
-- 🚪 **Session Management:** Handle authentication state and logout functionality.
-- 🔑 **Password Recovery:** Send six-digit OTP codes through email for password recovery.
-- 🔢 **OTP Validation:** Verify password-reset codes with a 10-minute validity period.
-- 🔄 **Password Update:** Allow users to set a new password after successful OTP verification.
-- 📱 **Responsive Interface:** Build an adaptable user interface with Tailwind CSS and shadcn/ui.
-- ✅ **Form Validation & Feedback:** Provide validation messages, loading states, and toast notifications.
+- <img src="https://api.iconify.design/lucide/user-round-plus.svg?color=%234F46E5" width="16" height="16" align="center" /> **Account Registration:** Register users with username, email, and password.
+- <img src="https://api.iconify.design/lucide/mail-check.svg?color=%234F46E5" width="16" height="16" align="center" /> **Email Verification:** Verify user accounts through email-based verification links.
+- <img src="https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5" width="16" height="16" align="center" /> **JWT Authentication:** Authenticate users using JSON Web Tokens and bcryptjs password hashing.
+- <img src="https://api.iconify.design/lucide/lock-keyhole.svg?color=%234F46E5" width="16" height="16" align="center" /> **Protected Routes:** Restrict application access to authenticated users.
+- <img src="https://api.iconify.design/lucide/log-out.svg?color=%234F46E5" width="16" height="16" align="center" /> **Session Management:** Handle authentication state and logout functionality.
+- <img src="https://api.iconify.design/lucide/key-round.svg?color=%234F46E5" width="16" height="16" align="center" /> **Password Recovery:** Send six-digit OTP codes through email for password recovery.
+- <img src="https://api.iconify.design/lucide/badge-check.svg?color=%234F46E5" width="16" height="16" align="center" /> **OTP Validation:** Verify password-reset codes with a 10-minute validity period.
+- <img src="https://api.iconify.design/lucide/refresh-cw.svg?color=%234F46E5" width="16" height="16" align="center" /> **Password Update:** Allow users to set a new password after successful OTP verification.
+- <img src="https://api.iconify.design/lucide/smartphone.svg?color=%234F46E5" width="16" height="16" align="center" /> **Responsive Interface:** Build an adaptable user interface with Tailwind CSS and shadcn/ui.
+- <img src="https://api.iconify.design/lucide/message-square-check.svg?color=%234F46E5" width="16" height="16" align="center" /> **Form Validation & Feedback:** Provide validation messages, loading states, and toast notifications.
 
 ## <img src="https://api.iconify.design/lucide/layers-3.svg?color=%234F46E5" width="20" height="20" align="center" /> Technology Stack
 
-| Category          | Technologies                       |
-| :---------------- | :--------------------------------- |
-| Frontend          | React 19, Vite 8, JavaScript       |
-| Routing           | React Router 7                     |
-| Styling           | Tailwind CSS 4, shadcn/ui, Base UI |
-| UI Icons          | Lucide React                       |
-| API Communication | Axios                              |
-| Notifications     | Sonner                             |
-| Backend           | Node.js, Express 5                 |
-| Database          | MongoDB, Mongoose                  |
-| Authentication    | JWT, bcryptjs                      |
-| Email Service     | Resend, Handlebars                 |
-| Validation        | Yup                                |
-| Deployment        | Vercel, Render                     |
+| Category              | Technologies                       |
+| --------------------- | ---------------------------------- |
+| **Frontend**          | React 19, Vite 8, JavaScript       |
+| **Routing**           | React Router 7                     |
+| **Styling**           | Tailwind CSS 4, shadcn/ui, Base UI |
+| **UI Icons**          | Lucide React                       |
+| **API Communication** | Axios                              |
+| **Notifications**     | Sonner                             |
+| **Backend**           | Node.js, Express 5                 |
+| **Database**          | MongoDB, Mongoose                  |
+| **Authentication**    | JWT, bcryptjs                      |
+| **Email Service**     | Resend, Handlebars                 |
+| **Validation**        | Yup                                |
+| **Deployment**        | Vercel, Render                     |
 
 ## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%234F46E5" width="20" height="20" align="center" /> Project Structure
 
@@ -353,7 +361,7 @@ AuthFlow/
 
 The application supports the following authentication flows:
 
-### <img src="https://api.iconify.design/lucide/user-plus.svg?color=%234F46E5" width="17" height="17" align="center" /> Registration and Verification
+### <img src="https://api.iconify.design/lucide/user-round-plus.svg?color=%234F46E5" width="17" height="17" align="center" /> Registration and Verification
 
 1. User submits registration details.
 2. Backend validates the submitted information and creates the account.
@@ -379,7 +387,7 @@ The application supports the following authentication flows:
 All authentication endpoints use `/user` as the base route.
 
 | Method | Endpoint                       | Description                       |
-| :----- | :----------------------------- | :-------------------------------- |
+| ------ | ------------------------------ | --------------------------------- |
 | `POST` | `/user/register`               | Register a new user               |
 | `POST` | `/user/verify`                 | Verify email using a Bearer token |
 | `POST` | `/user/login`                  | Authenticate a user               |
@@ -389,8 +397,6 @@ All authentication endpoints use `/user` as the base route.
 | `POST` | `/user/change-Password/:email` | Update the account password       |
 
 ## <img src="https://api.iconify.design/lucide/terminal-square.svg?color=%234F46E5" width="20" height="20" align="center" /> Getting Started
-
-Follow these steps to run AuthFlow locally.
 
 ### <img src="https://api.iconify.design/lucide/list-checks.svg?color=%234F46E5" width="17" height="17" align="center" /> Prerequisites
 
@@ -445,7 +451,7 @@ npm install
 Create a `.env` file inside the `frontend` directory:
 
 ```env
-VITE_API_URL=http://localhost:8000
+VITE_API_URL=https://authflow-bgfc.onrender.com
 ```
 
 Start the frontend development server:
@@ -462,10 +468,10 @@ Frontend runs at `http://localhost:5173`.
 
 AuthFlow is deployed using separate platforms for the frontend and backend.
 
-| Service  | Platform | Deployment URL                                                 |
-| :------- | :------- | :------------------------------------------------------------- |
-| Frontend | Vercel   | [View Live Application](https://auth-flow-nine-mu.vercel.app/) |
-| Backend  | Render   | [View Backend API](https://authflow-bgfc.onrender.com/)        |
+| Service      | Platform | Deployment URL                                                 |
+| ------------ | -------- | -------------------------------------------------------------- |
+| **Frontend** | Vercel   | [View Live Application](https://auth-flow-nine-mu.vercel.app/) |
+| **Backend**  | Render   | [View Backend API](https://authflow-bgfc.onrender.com/)        |
 
 ### <img src="https://api.iconify.design/lucide/settings-2.svg?color=%234F46E5" width="17" height="17" align="center" /> Deployment Configuration
 
@@ -480,7 +486,7 @@ AuthFlow is deployed using separate platforms for the frontend and backend.
 
 <p>
   <a href="https://github.com/mg2658094-hub">
-    <img src="https://img.shields.io/badge/GitHub-mg2658094--hub-181717?logo=github&logoColor=white" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-mg2658094--hub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
 </p>
 
