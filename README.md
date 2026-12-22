@@ -1,10 +1,14 @@
+<div align="center">
+
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5" width="56" height="56" alt="AuthFlow logo" />
+
 # AuthFlow
 
-### Secure Authentication & Account Management
+### A Secure & Modern Authentication Platform
 
 A full-stack authentication application built with **React, Node.js, Express, and MongoDB**, featuring email verification, JWT-based authentication, protected routes, and OTP-powered password recovery.
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React" />
   <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&logoColor=white" alt="Node.js" />
@@ -13,19 +17,21 @@ A full-stack authentication application built with **React, Node.js, Express, an
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-**Live Application:** https://auth-flow-nine-mu.vercel.app/
+**[Live Application](https://auth-flow-nine-mu.vercel.app/)**
 
 **Frontend:** Vercel · **Backend:** Render · **Database:** MongoDB Atlas
 
+</div>
+
 ---
 
-## <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%236366f1" width="20" /> Overview
+## <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%234F46E5" width="19" height="19" align="center" /> Overview
 
 AuthFlow provides a complete account authentication workflow, from user registration and email verification to login and password recovery.
 
 The application follows a client-server architecture, with a React-based frontend communicating with a REST API built using Node.js and Express. MongoDB manages user data, while JWT handles authentication and Resend provides email delivery.
 
-## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%236366f1" width="20" /> Key Features
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%234F46E5" width="19" height="19" align="center" /> Key Features
 
 - **Account Registration:** Register users with username, email, and password.
 - **Email Verification:** Verify user accounts through email-based verification links.
@@ -38,7 +44,7 @@ The application follows a client-server architecture, with a React-based fronten
 - **Responsive Interface:** Build an adaptable user interface with Tailwind CSS and shadcn/ui.
 - **Form Validation & Feedback:** Provide validation messages, loading states, and toast notifications.
 
-## <img src="https://api.iconify.design/lucide/layers-3.svg?color=%236366f1" width="20" /> Technology Stack
+## <img src="https://api.iconify.design/lucide/layers-3.svg?color=%234F46E5" width="19" height="19" align="center" /> Technology Stack
 
 | Category          | Technologies                       |
 | ----------------- | ---------------------------------- |
@@ -55,7 +61,7 @@ The application follows a client-server architecture, with a React-based fronten
 | Validation        | Yup                                |
 | Deployment        | Vercel, Render                     |
 
-## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%236366f1" width="20" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%234F46E5" width="19" height="19" align="center" /> Project Structure
 
 ```text
 AuthFlow/
@@ -95,7 +101,7 @@ AuthFlow/
 └── README.md
 ```
 
-## <img src="https://api.iconify.design/lucide/route.svg?color=%236366f1" width="20" /> Authentication Workflow
+## <img src="https://api.iconify.design/lucide/route.svg?color=%234F46E5" width="19" height="19" align="center" /> Authentication Workflow
 
 The application supports the following authentication flows:
 
@@ -120,7 +126,7 @@ The application supports the following authentication flows:
 3. User submits the OTP for verification.
 4. After successful verification, the user can update their password.
 
-## <img src="https://api.iconify.design/lucide/network.svg?color=%236366f1" width="20" /> API Reference
+## <img src="https://api.iconify.design/lucide/network.svg?color=%234F46E5" width="19" height="19" align="center" /> API Reference
 
 All authentication endpoints use `/user` as the base route.
 
@@ -134,7 +140,7 @@ All authentication endpoints use `/user` as the base route.
 | POST   | `/user/verify-otp/:email`      | Verify the password-reset OTP     |
 | POST   | `/user/change-Password/:email` | Update the account password       |
 
-## <img src="https://api.iconify.design/lucide/terminal-square.svg?color=%236366f1" width="20" /> Getting Started
+## <img src="https://api.iconify.design/lucide/terminal-square.svg?color=%234F46E5" width="19" height="19" align="center" /> Getting Started
 
 ### Prerequisites
 
@@ -202,7 +208,7 @@ Frontend runs at `http://localhost:5173`.
 
 > **Environment Security:** Keep environment files and sensitive credentials private. Never commit API keys, database credentials, or JWT secrets to the repository.
 
-## <img src="https://api.iconify.design/lucide/cloud-upload.svg?color=%236366f1" width="20" /> Production Deployment
+## <img src="https://api.iconify.design/lucide/cloud-upload.svg?color=%234F46E5" width="19" height="19" align="center" /> Production Deployment
 
 AuthFlow is deployed using separate platforms for the frontend and backend.
 
@@ -218,7 +224,7 @@ AuthFlow is deployed using separate platforms for the frontend and backend.
 - **Database — MongoDB Atlas:** Stores application and user data.
 - **Environment Configuration:** Production API URLs and sensitive environment variables are configured through the respective hosting platforms.
 
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%236366f1" width="20" /> Author
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%234F46E5" width="19" height="19" align="center" /> Author
 
 **Manoj Kumar Giri**
 
