@@ -75,80 +75,32 @@ The application follows a client-server architecture, with a React-based fronten
 AuthFlow/
 │
 ├── backend/
-│   │
 │   ├── controllers/
-│   │   └── userController.js
-│   │
 │   ├── database/
-│   │   └── db.js
-│   │
 │   ├── emailVerify/
-│   │   ├── sendOtpMail.js
-│   │   ├── template.hbs
-│   │   └── verifyMail.js
-│   │
 │   ├── middleware/
-│   │   └── isAuthenticated.js
-│   │
 │   ├── models/
-│   │   ├── sessionModel.js
-│   │   └── userModel.js
-│   │
 │   ├── routes/
 │   ├── validators/
 │   ├── .env
+│   ├── .gitignore
 │   ├── package.json
 │   └── server.js
 │
 ├── frontend/
-│   │
 │   ├── src/
-│   │   │
 │   │   ├── assets/
-│   │   │   └── react.svg
-│   │   │
 │   │   ├── components/
-│   │   │   ├── ui/
-│   │   │   │   ├── badge.jsx
-│   │   │   │   ├── button.jsx
-│   │   │   │   ├── card.jsx
-│   │   │   │   ├── dropdown-menu.jsx
-│   │   │   │   ├── input.jsx
-│   │   │   │   ├── label.jsx
-│   │   │   │   └── sonner.jsx
-│   │   │   │
-│   │   │   ├── Hero.jsx
-│   │   │   ├── Navbar.jsx
-│   │   │   └── ProtectedRoute.jsx
-│   │   │
 │   │   ├── context/
-│   │   │   ├── UserContext.jsx
-│   │   │   ├── UserProvider.jsx
-│   │   │   └── useUser.jsx
-│   │   │
 │   │   ├── lib/
-│   │   │   └── utils.js
-│   │   │
 │   │   ├── pages/
-│   │   │   ├── ChangePassword.jsx
-│   │   │   ├── ForgotPassword.jsx
-│   │   │   ├── Home.jsx
-│   │   │   ├── Login.jsx
-│   │   │   ├── Signup.jsx
-│   │   │   ├── Verify.jsx
-│   │   │   ├── VerifyEmail.jsx
-│   │   │   └── VerifyOTP.jsx
-│   │   │
 │   │   ├── App.jsx
 │   │   ├── index.css
 │   │   └── main.jsx
 │   │
 │   ├── .gitignore
 │   ├── components.json
-│   ├── eslint.config.js
 │   ├── index.html
-│   ├── jsconfig.json
-│   ├── package-lock.json
 │   ├── package.json
 │   ├── vercel.json
 │   └── vite.config.js
