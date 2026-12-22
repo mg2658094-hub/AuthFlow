@@ -31,7 +31,7 @@ const Navbar = () => {
       const accessToken = localStorage.getItem("accessToken");
 
       const res = await axios.post(
-        "http://localhost:8000/user/logout",
+        "https://authflow-bgfc.onrender.com/user/logout",
         {},
         {
           headers: {
