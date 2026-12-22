@@ -21,6 +21,7 @@
     "mongoose": "^9.12.3",
     "nodemailer": "^10.6.1",
     "nodemon": "^3.1.14",
+    "resend": "^6.50.1",
     "tailwind-merge": "^3.7.3",
     "yup": "^1.7.1"
   }
