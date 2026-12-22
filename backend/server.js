@@ -8,15 +8,27 @@ const app = express();
 
 const PORT = process.env.PORT || 8000;
 
-// Middleware
-app.use(express.json());
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://auth-flow-nine-mu.vercel.app",
+];
 
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL,
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.includes(origin)) {
+        callback(null, true);
+      } else {
+        callback(new Error("Not allowed by CORS"));
+      }
+    },
     credentials: true,
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
   }),
 );
+
+app.use(express.json());
 
 // Routes
 app.use("/user", userRoute);
@@ -25,7 +37,7 @@ app.use("/user", userRoute);
 app.listen(PORT, async () => {
   try {
     await connectDb();
-    console.log(`Server running at http://localhost:${PORT}`);
+    console.log(`Server running on port ${PORT}`);
   } catch (error) {
     console.log("Database connection failed:", error);
   }
