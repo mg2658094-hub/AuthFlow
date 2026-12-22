@@ -248,10 +248,9 @@ Designed & Developed by Manoj Kumar Giri.
 
 <div align="center">
 
-<h1>
-  <img src="https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5" width="32" height="32" align="center" alt="AuthFlow" />
-  AuthFlow
-</h1>
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5" width="48" height="48" alt="AuthFlow Logo" />
+
+<h1>AuthFlow</h1>
 
 ### A Secure & Modern Authentication Platform
 
@@ -282,43 +281,44 @@ A full-stack authentication application built with React, Node.js, Express, and 
 
 ---
 
-## 🏠 Overview
+## Overview
 
 AuthFlow provides a complete account authentication workflow, from user registration and email verification to login and password recovery.
 
 The application follows a client-server architecture, with a React-based frontend communicating with a REST API built using Node.js and Express. MongoDB manages user data, while JWT handles authentication and Resend provides email delivery.
 
-## ✨ Key Features
+## Key Features
 
-- 👤 **Account Registration:** Register users with username, email, and password.
-- 📧 **Email Verification:** Verify user accounts through email-based verification links.
-- 🛡️ **JWT Authentication:** Authenticate users using JSON Web Tokens and bcryptjs password hashing.
-- 🔒 **Protected Routes:** Restrict application access to authenticated users.
-- 🚪 **Session Management:** Handle authentication state and logout functionality.
-- 🔑 **Password Recovery:** Send six-digit OTP codes through email for password recovery.
-- ✅ **OTP Validation:** Verify password-reset codes with a 10-minute validity period.
-- 🔐 **Password Update:** Allow users to set a new password after successful OTP verification.
-- 📱 **Responsive Interface:** Build an adaptable user interface with Tailwind CSS and shadcn/ui.
-- 💬 **Form Validation & Feedback:** Provide validation messages, loading states, and toast notifications.
+- **Account Registration:** Register users with username, email, and password.
+- **Email Verification:** Verify user accounts through email-based verification links.
+- **JWT Authentication:** Secure authentication using JSON Web Tokens.
+- **Password Hashing:** Protect user passwords using bcryptjs.
+- **Protected Routes:** Restrict access to authenticated users.
+- **Session Management:** Manage user authentication and logout.
+- **Password Recovery:** Reset forgotten passwords using email-based OTP verification.
+- **OTP Validation:** Validate six-digit OTPs with a 10-minute validity period.
+- **Password Update:** Allow users to securely set a new password.
+- **Responsive Interface:** Responsive UI built with Tailwind CSS and shadcn/ui.
+- **Form Validation & Feedback:** Validate user input and display notifications.
 
-## 🧰 Technology Stack
+## Technology Stack
 
-| Category              | Technologies                       |
-| --------------------- | ---------------------------------- |
-| **Frontend**          | React 19, Vite 8, JavaScript       |
-| **Routing**           | React Router 7                     |
-| **Styling**           | Tailwind CSS 4, shadcn/ui, Base UI |
-| **UI Icons**          | Lucide React                       |
-| **API Communication** | Axios                              |
-| **Notifications**     | Sonner                             |
-| **Backend**           | Node.js, Express 5                 |
-| **Database**          | MongoDB, Mongoose                  |
-| **Authentication**    | JWT, bcryptjs                      |
-| **Email Service**     | Resend, Handlebars                 |
-| **Validation**        | Yup                                |
-| **Deployment**        | Vercel, Render                     |
+| Category          | Technologies                       |
+| ----------------- | ---------------------------------- |
+| Frontend          | React 19, Vite 8, JavaScript       |
+| Routing           | React Router 7                     |
+| Styling           | Tailwind CSS 4, shadcn/ui, Base UI |
+| UI Icons          | Lucide React                       |
+| API Communication | Axios                              |
+| Notifications     | Sonner                             |
+| Backend           | Node.js, Express 5                 |
+| Database          | MongoDB, Mongoose                  |
+| Authentication    | JWT, bcryptjs                      |
+| Email Service     | Resend, Handlebars                 |
+| Validation        | Yup                                |
+| Deployment        | Vercel, Render                     |
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 AuthFlow/
@@ -358,66 +358,76 @@ AuthFlow/
 └── README.md
 ```
 
-## 🔀 Authentication Workflow
+## Authentication Workflow
 
-The application supports the following authentication flows:
+### 1. User Registration
 
-### 👤 Registration and Verification
+- Users submit their username, email, and password.
+- The backend validates the submitted information.
+- User details are stored in MongoDB.
+- A verification email is sent to the registered email address.
+- Users verify their accounts through the email verification link.
 
-1. User submits registration details.
-2. Backend validates the submitted information and creates the account.
-3. A verification email is sent to the registered address.
-4. User follows the verification link to verify the account.
+### 2. User Login
 
-### 🛡️ Login and Protected Access
+- Users enter their registered email and password.
+- The backend validates the credentials.
+- A JWT token is generated after successful authentication.
+- Protected routes become accessible to authenticated users.
 
-1. User submits email and password.
-2. Backend validates credentials.
-3. JWT is issued after successful authentication.
-4. Protected routes allow access to authenticated users.
+### 3. Password Recovery
 
-### 🔑 Password Recovery
+- Users request a password reset using their registered email.
+- A six-digit OTP is sent to their email address.
+- Users submit the OTP for verification.
+- The OTP is valid for 10 minutes.
+- After successful verification, users can update their password.
 
-1. User requests a password-reset OTP.
-2. An OTP is delivered through email.
-3. User submits the OTP for verification.
-4. After successful verification, the user can update their password.
-
-## 🌐 API Reference
-
-All authentication endpoints use `/user` as the base route.
+## API Endpoints
 
 | Method | Endpoint                       | Description                       |
 | ------ | ------------------------------ | --------------------------------- |
-| `POST` | `/user/register`               | Register a new user               |
-| `POST` | `/user/verify`                 | Verify email using a Bearer token |
-| `POST` | `/user/login`                  | Authenticate a user               |
-| `POST` | `/user/logout`                 | Log out the authenticated user    |
-| `POST` | `/user/forgot-password`        | Request a password-reset OTP      |
-| `POST` | `/user/verify-otp/:email`      | Verify the password-reset OTP     |
-| `POST` | `/user/change-Password/:email` | Update the account password       |
+| POST   | `/user/register`               | Register a new user               |
+| POST   | `/user/verify`                 | Verify email using a Bearer token |
+| POST   | `/user/login`                  | Authenticate a user               |
+| POST   | `/user/logout`                 | Log out a user                    |
+| POST   | `/user/forgot-password`        | Request password reset OTP        |
+| POST   | `/user/verify-otp/:email`      | Verify password reset OTP         |
+| POST   | `/user/change-Password/:email` | Update password                   |
 
-## 💻 Getting Started
+## Getting Started
 
-### 📋 Prerequisites
+Follow these steps to run AuthFlow locally.
+
+### Prerequisites
+
+Make sure you have the following installed:
 
 - Node.js and npm
-- MongoDB Atlas account or a local MongoDB instance
+- MongoDB Atlas account or local MongoDB installation
 - Resend account and API key
 
-### 1. 📥 Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/mg2658094-hub/AuthFlow.git
+```
+
+```bash
 cd AuthFlow
 ```
 
-### 2. ⚙️ Backend Setup
+### 2. Backend Setup
 
-Navigate to the backend directory and install dependencies:
+Navigate to the backend directory:
 
 ```bash
 cd backend
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
@@ -432,27 +442,36 @@ MAIL_FROM=your_verified_sender_address
 FRONTEND_URL=http://localhost:5173
 ```
 
-Start the backend development server:
+Start the backend server:
 
 ```bash
 npm run dev
 ```
 
-Backend runs at `http://localhost:8000`.
+Backend runs at:
 
-### 3. 🎨 Frontend Setup
+```text
+http://localhost:8000
+```
 
-Open another terminal from the project root:
+### 3. Frontend Setup
+
+Open another terminal and navigate to the frontend directory:
 
 ```bash
 cd frontend
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
 Create a `.env` file inside the `frontend` directory:
 
 ```env
-VITE_API_URL=https://authflow-bgfc.onrender.com
+VITE_API_URL=http://localhost:8000
 ```
 
 Start the frontend development server:
@@ -461,46 +480,49 @@ Start the frontend development server:
 npm run dev
 ```
 
-Frontend runs at `http://localhost:5173`.
+Frontend runs at:
 
-> **Environment Security:** Keep environment files and sensitive credentials private. Never commit API keys, database credentials, or JWT secrets to the repository.
+```text
+http://localhost:5173
+```
 
-## 🚀 Production Deployment
+**Note:** Keep your environment variables and secret keys private. Never commit `.env` files to GitHub.
 
-AuthFlow is deployed using separate platforms for the frontend and backend.
+## Deployment
 
-| Service      | Platform | Deployment URL                                                 |
-| ------------ | -------- | -------------------------------------------------------------- |
-| **Frontend** | Vercel   | [View Live Application](https://auth-flow-nine-mu.vercel.app/) |
-| **Backend**  | Render   | [View Backend API](https://authflow-bgfc.onrender.com/)        |
+AuthFlow is deployed using Vercel for the frontend and Render for the backend.
 
-### ⚙️ Deployment Configuration
+| Component | Platform      | Deployment                                                     |
+| --------- | ------------- | -------------------------------------------------------------- |
+| Frontend  | Vercel        | [View Live Application](https://auth-flow-nine-mu.vercel.app/) |
+| Backend   | Render        | [View Backend](https://authflow-bgfc.onrender.com/)            |
+| Database  | MongoDB Atlas | Cloud Database                                                 |
 
-- **Frontend — Vercel:** Hosts the production React application.
-- **Backend — Render:** Runs the Express API and processes authentication requests.
-- **Database — MongoDB Atlas:** Stores application and user data.
-- **Environment Configuration:** Production API URLs and sensitive environment variables are configured through the respective hosting platforms.
+### Live Application
 
-## 👨‍💻 Author
+The frontend is deployed on Vercel and communicates with the backend REST API hosted on Render.
 
-**Manoj Kumar Giri**
+MongoDB Atlas is used to store application data, while the required environment variables are configured on the respective deployment platforms.
 
-<p>
-  <a href="https://github.com/mg2658094-hub">
-    <img src="https://img.shields.io/badge/GitHub-mg2658094--hub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-</p>
+**Live URL:** https://auth-flow-nine-mu.vercel.app/
 
 ---
 
+## Author
+
 <div align="center">
 
-<h2>
-  <img src="https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5" width="32" height="32" align="center" alt="AuthFlow Logo" />
-  AuthFlow
-</h2>
+**Manoj Kumar Giri**
 
-**Secure. Simple. Reliable.**
+<a href="https://github.com/mg2658094-hub">
+  <img src="https://img.shields.io/badge/GitHub-mg2658094--hub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
+
+<br/><br/>
+
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5" width="24" height="24" alt="AuthFlow Logo" />
+
+**AuthFlow — Secure. Simple. Reliable.**
 
 Designed & Developed by Manoj Kumar Giri.
 
