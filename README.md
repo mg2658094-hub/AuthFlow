@@ -1,193 +1,236 @@
- <div align="center">
+✨ AuthFlow
 
-<img src="https://api.iconify.design/lucide/shield-check.svg?color=%236366f1" width="38" height="38" alt="AuthFlow" />
+🔐 Secure Authentication Made Simple
 
-# AuthFlow
+A full-stack authentication application built with React, Node.js, Express, and MongoDB.
 
-**Secure Full-Stack Authentication Application**
-
-A modern authentication system built with React and Node.js, featuring email verification, protected routes, and OTP-based password recovery.
-
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)](https://expressjs.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)](https://mongodb.com/)
-
-</div>
+""React" (https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)" (https://react.dev/)
+""Vite" (https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)" (https://vite.dev/)
+""Node.js" (https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&logoColor=white)" (https://nodejs.org/)
+""Express" (https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)" (https://expressjs.com/)
+""MongoDB" (https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)" (https://www.mongodb.com/)
+""Tailwind CSS" (https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)" (https://tailwindcss.com/)
 
 ---
 
-## ✨ Key Features
+🚀 Overview
 
-- <img src="https://api.iconify.design/lucide/user-plus.svg?color=%236366f1" width="16" height="16" /> User registration and login.
-- <img src="https://api.iconify.design/lucide/mail-check.svg?color=%236366f1" width="16" height="16" /> Email verification through verification links.
-- <img src="https://api.iconify.design/lucide/shield-check.svg?color=%236366f1" width="16" height="16" /> JWT-based authentication and protected routes.
-- <img src="https://api.iconify.design/lucide/log-out.svg?color=%236366f1" width="16" height="16" /> Secure logout.
-- <img src="https://api.iconify.design/lucide/key-round.svg?color=%236366f1" width="16" height="16" /> Password recovery using six-digit OTP.
-- <img src="https://api.iconify.design/lucide/timer.svg?color=%236366f1" width="16" height="16" /> OTP verification with 10-minute expiry.
-- <img src="https://api.iconify.design/lucide/mail.svg?color=%236366f1" width="16" height="16" /> Email delivery using Nodemailer and Handlebars.
-- <img src="https://api.iconify.design/lucide/bell.svg?color=%236366f1" width="16" height="16" /> Toast notifications using Sonner.
-- <img src="https://api.iconify.design/lucide/smartphone.svg?color=%236366f1" width="16" height="16" /> Responsive user interface.
+AuthFlow is a full-stack authentication project designed to provide a secure and simple account experience with email verification and password recovery.
 
-## 🛠️ Technology Stack
+The frontend is built with React and Tailwind CSS, while the backend uses Express, MongoDB, and JWT-based authentication.
 
-| Category | Technologies |
-|---|---|
-| Frontend | React 19, Vite 8, React Router |
-| Styling | Tailwind CSS 4 |
-| UI Components | shadcn/ui, Base UI, Lucide React |
-| Notifications | Sonner |
-| HTTP Client | Axios |
-| Backend | Node.js, Express 5 |
-| Database | MongoDB, Mongoose |
-| Authentication | JWT, bcryptjs |
-| Validation | Yup |
-| Email | Nodemailer, Handlebars |
+⭐ Key Features
 
-## 📁 Project Structure
+Feature| Description
+📝 User Registration| Create an account with username, email, and password.
+📧 Email Verification| Verify a new account through an email link.
+🔑 Secure Login| Authenticate users using bcrypt password comparison and JWTs.
+🛡️ Protected Routes| Restrict the home page to signed-in users.
+🚪 Logout| End the current session and clear the frontend access token.
+🔄 Forgot Password| Request a six-digit password-reset OTP by email.
+🔢 OTP Verification| Verify the OTP with a 10-minute validity period.
+🔒 Password Reset| Set a new password after the OTP flow.
+🎨 Responsive UI| Responsive interface using Tailwind CSS and shadcn/ui.
+🔔 User Feedback| Loading states, validation messages, and toast notifications.
 
-```text
+🧰 Technology Stack
+
+Frontend
+
+- React 19 and Vite 8
+- React Router 7
+- Tailwind CSS 4
+- shadcn/ui and Base UI
+- Lucide React
+- Axios and Sonner
+
+Backend
+
+- Node.js and Express 5
+- MongoDB and Mongoose
+- JSON Web Token (JWT)
+- bcryptjs
+- Resend and Handlebars
+- Yup validation
+
+📁 Project Structure
+
 AuthFlow/
 │
 ├── backend/
-│   ├── controllers/
-│   │   └── userController.js
-│   ├── database/
-│   │   └── db.js
-│   ├── emailVerify/
-│   │   ├── sendOtpMail.js
-│   │   ├── template.hbs
-│   │   └── verifyMail.js
-│   ├── middleware/
-│   │   └── isAuthenticated.js
-│   ├── models/
-│   │   ├── sessionModel.js
-│   │   └── userModel.js
-│   ├── routes/
-│   │   └── userRoute.js
-│   ├── validators/
-│   │   └── userValidate.js
-│   ├── .gitignore
-│   ├── package.json
-│   ├── package-lock.json
-│   └── server.js
+│ │
+│ ├── controllers/
+│ │ └── userController.js
+│ │
+│ ├── database/
+│ │ └── db.js
+│ │
+│ ├── emailVerify/
+│ │ ├── sendOtpMail.js
+│ │ ├── template.hbs
+│ │ └── verifyMail.js
+│ │
+│ ├── middleware/
+│ │ └── isAuthenticated.js
+│ │
+│ ├── models/
+│ │ ├── sessionModel.js
+│ │ └── userModel.js
+│ │
+│ ├── node_modules/
+│ ├── routes/
+│ ├── validators/
+│ ├── .env
+│ ├── package.json
+│ └── server.js
 │
 ├── frontend/
-│   ├── public/
-│   │   └── favicon.svg
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── components/
-│   │   │   ├── ui/
-│   │   │   ├── Hero.jsx
-│   │   │   ├── Navbar.jsx
-│   │   │   └── ProtectedRoute.jsx
-│   │   ├── context/
-│   │   │   ├── UserContext.jsx
-│   │   │   ├── UserProvider.jsx
-│   │   │   └── useUser.jsx
-│   │   ├── lib/
-│   │   │   └── utils.js
-│   │   ├── pages/
-│   │   │   ├── ChangePassword.jsx
-│   │   │   ├── ForgotPassword.jsx
-│   │   │   ├── Home.jsx
-│   │   │   ├── Login.jsx
-│   │   │   ├── Signup.jsx
-│   │   │   ├── Verify.jsx
-│   │   │   ├── VerifyEmail.jsx
-│   │   │   └── VerifyOTP.jsx
-│   │   ├── App.jsx
-│   │   ├── index.css
-│   │   └── main.jsx
-│   ├── .gitignore
-│   ├── components.json
-│   ├── eslint.config.js
-│   ├── index.html
-│   ├── jsconfig.json
-│   ├── package.json
-│   ├── package-lock.json
-│   └── vite.config.js
+│ │
+│ ├── src/
+│ │ │
+│ │ ├── assets/
+│ │ │ └── react.svg
+│ │ │
+│ │ ├── components/
+│ │ │ ├── ui/
+│ │ │ │ ├── badge.jsx
+│ │ │ │ ├── button.jsx
+│ │ │ │ ├── card.jsx
+│ │ │ │ ├── dropdown-menu.jsx
+│ │ │ │ ├── input.jsx
+│ │ │ │ ├── label.jsx
+│ │ │ │ └── sonner.jsx
+│ │ │ │
+│ │ │ ├── Hero.jsx
+│ │ │ ├── Navbar.jsx
+│ │ │ └── ProtectedRoute.jsx
+│ │ │
+│ │ ├── context/
+│ │ │ ├── UserContext.jsx
+│ │ │ ├── UserProvider.jsx
+│ │ │ └── useUser.jsx
+│ │ │
+│ │ ├── lib/
+│ │ │ └── utils.js
+│ │ │
+│ │ ├── pages/
+│ │ │ ├── ChangePassword.jsx
+│ │ │ ├── ForgotPassword.jsx
+│ │ │ ├── Home.jsx
+│ │ │ ├── Login.jsx
+│ │ │ ├── Signup.jsx
+│ │ │ ├── Verify.jsx
+│ │ │ ├── VerifyEmail.jsx
+│ │ │ └── VerifyOTP.jsx
+│ │ │
+│ │ ├── App.jsx
+│ │ ├── index.css
+│ │ └── main.jsx
+│ │
+│ ├── .gitignore
+│ ├── components.json
+│ ├── eslint.config.js
+│ ├── index.html
+│ ├── jsconfig.json
+│ ├── package-lock.json
+│ ├── package.json
+│ ├── vercel.json
+│ └── vite.config.js
 │
 └── README.md
-```
 
-## 🚀 Getting Started
+⚙️ Getting Started
 
-### Prerequisites
+📌 Prerequisites
 
 - Node.js and npm
-- MongoDB or MongoDB Atlas
-- Gmail App Password (for Gmail SMTP)
+- MongoDB Atlas account or a MongoDB instance
+- Resend API key for email delivery
 
-### 1. Clone Repository
+1️⃣ Clone the repository
 
-```bash
 git clone https://github.com/mg2658094-hub/AuthFlow.git
 cd AuthFlow
-```
 
-### 2. Backend Setup
+2️⃣ Install backend dependencies
 
-```bash
 cd backend
 npm install
-```
 
-Create a `.env` file inside `backend/`:
+3️⃣ Configure backend environment
 
-```env
+Create a ".env" file inside the "backend/" directory:
+
 PORT=8000
 MONGO_URI=your_mongodb_connection_string
-MAIL_USER=your_email@gmail.com
-MAIL_PASS=your_gmail_app_password
-SECRET_KEY=your_jwt_secret
+SECRET_KEY=your_long_random_jwt_secret
+RESEND_API_KEY=your_resend_api_key
+MAIL_FROM=your_verified_sender_address
 FRONTEND_URL=http://localhost:5173
-```
 
-Start the backend:
+Replace the example values with your own credentials.
 
-```bash
+«⚠️ Important: Keep ".env" private. Never upload real credentials, API keys, or JWT secrets to GitHub.»
+
+4️⃣ Start the backend
+
+Run from the "backend/" directory:
+
 npm run dev
-```
 
-### 3. Frontend Setup
+Backend default address: "http://localhost:8000"
 
-Open another terminal from the project root:
+5️⃣ Install and start the frontend
 
-```bash
+Open a second terminal from the project root:
+
 cd frontend
 npm install
 npm run dev
-```
 
-Open the local URL provided by Vite:
+Create a ".env" file inside the "frontend/" directory:
 
-`http://localhost:5173`
+VITE_API_URL=http://localhost:8000
 
-## 🔗 API Endpoints
+Frontend default address: "http://localhost:5173"
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | `/user/register` | Register user |
-| POST | `/user/verify` | Verify email |
-| POST | `/user/login` | User login |
-| POST | `/user/logout` | User logout |
-| POST | `/user/forgot-password` | Request OTP |
-| POST | `/user/verify-otp/:email` | Verify OTP |
-| POST | `/user/change-Password/:email` | Reset password |
+🔌 API Reference
 
-## 👨‍💻 Author
+All API routes use the "/user" base path.
 
-**Manoj Kumar Giri**
+Method| Endpoint| Description
+POST| "/user/register"| Register a new user
+POST| "/user/verify"| Verify email using a Bearer token
+POST| "/user/login"| Authenticate a user
+POST| "/user/logout"| Log out
+POST| "/user/forgot-password"| Request a password-reset OTP
+POST| "/user/verify-otp/:email"| Verify the OTP
+POST| "/user/change-Password/:email"| Update the account password
 
-[![GitHub](https://img.shields.io/badge/GitHub-mg2658094--hub-181717?logo=github)](https://github.com/mg2658094-hub)
+☁️ Deployment
+
+AuthFlow is deployed using Render for the backend and Vercel for the frontend.
+
+Component| Platform| Deployment
+Frontend| Vercel| "View Live Application" (https://auth-flow-nine-mu.vercel.app/)
+Backend| Render| "View Backend API" (https://authflow-bgfc.onrender.com/)
+
+Deployment Configuration
+
+- Frontend (Vercel): Hosts the React application and handles the user interface.
+- Backend (Render): Hosts the Node.js and Express API, handles authentication requests, and connects to MongoDB.
+- Environment Variables: Production API URLs and sensitive credentials are configured through the respective hosting platform settings.
+
+👨‍💻 Author
+
+Manoj Kumar Giri
+
+""GitHub" (https://img.shields.io/badge/GitHub-mg2658094--hub-181717?logo=github)" (https://github.com/mg2658094-hub)
 
 ---
 
-<div align="center">
+<div align="center">⭐ AuthFlow — Secure. Simple. Reliable.
 
-**Designed & Developed by Manoj Kumar Giri.**
+Designed & Developed by Manoj Kumar Giri.
 
 </div>
