@@ -1,20 +1,25 @@
-import nodemailer from "nodemailer";
+import { Resend } from "resend";
 import "dotenv/config";
 
+const resend = new Resend(process.env.RESEND_API_KEY);
+
 export const sendOtpMail = async (email, otp) => {
-  const transporter = nodemailer.createTransport({
-    service: "gmail",
-    auth: {
-      user: process.env.MAIL_USER,
-      pass: process.env.MAIL_PASS,
-    },
+  const { data, error } = await resend.emails.send({
+    from: process.env.MAIL_FROM,
+    to: email,
+    subject: "Password Reset OTP - AuthFlow",
+    html: `
+      <h2>Password Reset</h2>
+      <p>Your OTP is: <strong>${otp}</strong></p>
+      <p>This OTP is valid for 10 minutes.</p>
+    `,
   });
 
-  const mailOptions = {
-    from: process.env.MAIL_USER,
-    to: email,
-    subject: "Password reset OTP",
-    html: `<p>Your OTP for password reset is: <b>${otp}</b>. It is valid for 10 minutes.</p>`,
-  };
-  await transporter.sendMail(mailOptions);
+  if (error) {
+    throw new Error(error.message);
+  }
+
+  console.log("OTP email sent:", data.id);
+
+  return data;
 };

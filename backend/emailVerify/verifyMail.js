@@ -1,5 +1,5 @@
-import nodemailer from "nodemailer";
-import "dotenv/config.js";
+import { Resend } from "resend";
+import "dotenv/config";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
@@ -7,6 +7,8 @@ import handlebars from "handlebars";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+
+const resend = new Resend(process.env.RESEND_API_KEY);
 
 export const verifyMail = async (token, email) => {
   const emailTemplateSource = fs.readFileSync(
@@ -20,25 +22,18 @@ export const verifyMail = async (token, email) => {
 
   const htmlToSend = template({ verificationUrl });
 
-  const transporter = nodemailer.createTransport({
-    service: "gmail",
-    auth: {
-      user: process.env.MAIL_USER,
-      pass: process.env.MAIL_PASS,
-    },
+  const { data, error } = await resend.emails.send({
+    from: process.env.MAIL_FROM,
+    to: email,
+    subject: "Email Verification - AuthFlow",
+    html: htmlToSend,
   });
 
-  const mailConfigurations = {
-    from: process.env.MAIL_USER,
-    to: email,
-    subject: "Email Verification",
-    html: htmlToSend,
-  };
+  if (error) {
+    throw new Error(error.message);
+  }
 
-  const info = await transporter.sendMail(mailConfigurations);
+  console.log("Verification email sent:", data.id);
 
-  console.log("Email sent successfully");
-  console.log("Message ID:", info.messageId);
-
-  return info;
+  return data;
 };
