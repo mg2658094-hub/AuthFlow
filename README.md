@@ -289,17 +289,17 @@ The application follows a client-server architecture, with a React-based fronten
 
 ## Key Features
 
-- **Account Registration:** Register users with username, email, and password.
-- **Email Verification:** Verify user accounts through email-based verification links.
-- **JWT Authentication:** Secure authentication using JSON Web Tokens.
-- **Password Hashing:** Protect user passwords using bcryptjs.
-- **Protected Routes:** Restrict access to authenticated users.
-- **Session Management:** Manage user authentication and logout.
-- **Password Recovery:** Reset forgotten passwords using email-based OTP verification.
-- **OTP Validation:** Validate six-digit OTPs with a 10-minute validity period.
-- **Password Update:** Allow users to securely set a new password.
-- **Responsive Interface:** Responsive UI built with Tailwind CSS and shadcn/ui.
-- **Form Validation & Feedback:** Validate user input and display notifications.
+- 👤 **Account Registration:** Register users with username, email, and password.
+- 📧 **Email Verification:** Verify user accounts through email-based verification links.
+- 🔐 **JWT Authentication:** Secure authentication using JSON Web Tokens.
+- 🔒 **Password Hashing:** Protect user passwords using bcryptjs.
+- 🛡️ **Protected Routes:** Restrict access to authenticated users.
+- 🚪 **Session Management:** Manage user authentication and logout.
+- 🔑 **Password Recovery:** Reset forgotten passwords using email-based OTP verification.
+- 🔢 **OTP Validation:** Validate six-digit OTPs with a 10-minute validity period.
+- 🔄 **Password Update:** Allow users to securely set a new password.
+- 📱 **Responsive Interface:** Responsive UI built with Tailwind CSS and shadcn/ui.
+- ✅ **Form Validation & Feedback:** Validate user input and display notifications.
 
 ## Technology Stack
 
