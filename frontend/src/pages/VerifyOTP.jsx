@@ -55,7 +55,7 @@ const VerifyOTP = () => {
       setError("");
 
       const res = await axios.post(
-        `http://localhost:8000/user/verify-otp/${email}`,
+        `https://authflow-bgfc.onrender.com/user/verify-otp/${email}`,
         { otp: finalOtp },
       );
 

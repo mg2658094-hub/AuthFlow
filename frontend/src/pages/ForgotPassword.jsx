@@ -35,7 +35,7 @@ const ForgotPassword = () => {
       setError("");
 
       const res = await axios.post(
-        "http://localhost:8000/user/forgot-password",
+        "https://authflow-bgfc.onrender.com/user/forgot-password",
         {
           email,
         },

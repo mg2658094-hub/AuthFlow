@@ -43,7 +43,7 @@ const Signup = () => {
       setIsLoading(true);
 
       const res = await axios.post(
-        "http://localhost:8000/user/register",
+        "https://authflow-bgfc.onrender.com/user/register",
         formData,
         {
           headers: {
