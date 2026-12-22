@@ -246,36 +246,39 @@ Designed & Developed by Manoj Kumar Giri.
 
 </div> -->
 
- <div align="center">
+&#x20;\<div align="center">
 
-# 🛡️ AuthFlow
+\<h1>
+&#x20; \<img src="[https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5](https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5)" width="32" height="32" align="center" alt="AuthFlow" />
+&#x20; AuthFlow
+\</h1>
 
 ### A Secure & Modern Authentication Platform
 
 A full-stack authentication application built with React, Node.js, Express, and MongoDB, featuring email verification, JWT-based authentication, protected routes, and OTP-powered password recovery.
 
-<br/>
+\<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)" alt="React" />
+&#x20; \<img src="[https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)" alt="Vite" />
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white)" alt="Node.js" />
+&#x20; \<img src="[https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white)" alt="Express" />
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white)" alt="MongoDB" />
+&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)" alt="Tailwind CSS" />
+\</p>
 
-<br/>
+\<br/>
 
-<a href="https://auth-flow-nine-mu.vercel.app/">
-  <img src="https://img.shields.io/badge/🚀_Live_Application-4F46E5?style=for-the-badge" alt="Live Application" />
-</a>
+\<a href="[https://auth-flow-nine-mu.vercel.app/](https://auth-flow-nine-mu.vercel.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/🚀_Live_Application-4F46E5?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Application-4F46E5?style=for-the-badge)" alt="Live Application" />
+\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-**Frontend:** Vercel &nbsp; · &nbsp; **Backend:** Render &nbsp; · &nbsp; **Database:** MongoDB Atlas
+**Frontend:** Vercel · **Backend:** Render · **Database:** MongoDB Atlas
 
-</div>
+\</div>
 
 ---
 
@@ -301,7 +304,7 @@ The application follows a client-server architecture, with a React-based fronten
 ## 🧰 Technology Stack
 
 | Category              | Technologies                       |
-| :-------------------- | :--------------------------------- |
+| --------------------- | ---------------------------------- |
 | **Frontend**          | React 19, Vite 8, JavaScript       |
 | **Routing**           | React Router 7                     |
 | **Styling**           | Tailwind CSS 4, shadcn/ui, Base UI |
@@ -385,7 +388,7 @@ The application supports the following authentication flows:
 All authentication endpoints use `/user` as the base route.
 
 | Method | Endpoint                       | Description                       |
-| :----- | :----------------------------- | :-------------------------------- |
+| ------ | ------------------------------ | --------------------------------- |
 | `POST` | `/user/register`               | Register a new user               |
 | `POST` | `/user/verify`                 | Verify email using a Bearer token |
 | `POST` | `/user/login`                  | Authenticate a user               |
@@ -467,7 +470,7 @@ Frontend runs at `http://localhost:5173`.
 AuthFlow is deployed using separate platforms for the frontend and backend.
 
 | Service      | Platform | Deployment URL                                                 |
-| :----------- | :------- | :------------------------------------------------------------- |
+| ------------ | -------- | -------------------------------------------------------------- |
 | **Frontend** | Vercel   | [View Live Application](https://auth-flow-nine-mu.vercel.app/) |
 | **Backend**  | Render   | [View Backend API](https://authflow-bgfc.onrender.com/)        |
 
@@ -482,20 +485,19 @@ AuthFlow is deployed using separate platforms for the frontend and backend.
 
 **Manoj Kumar Giri**
 
-<p>
-  <a href="https://github.com/mg2658094-hub">
-    <img src="https://img.shields.io/badge/GitHub-mg2658094--hub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-</p>
+\<p> \<a href="[https://github.com/mg2658094-hub](https://github.com/mg2658094-hub)"> \<img src="[https://img.shields.io/badge/GitHub-mg2658094--hub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-mg2658094--hub-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub Profile" /> \</a> \</p>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# 🛡️ AuthFlow
+\<h2>
+&#x20; \<img src="[https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5](https://api.iconify.design/lucide/shield-check.svg?color=%234F46E5)" width="32" height="32" align="center" alt="AuthFlow Logo" />
+&#x20; AuthFlow
+\</h2>
 
 **Secure. Simple. Reliable.**
 
 Designed & Developed by Manoj Kumar Giri.
 
-</div>
+\</div>
